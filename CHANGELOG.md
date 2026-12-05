@@ -1,3 +1,10 @@
+## [3.4.3](https://github.com/wfcd/warframe-status/compare/v3.4.2...v3.4.3) (2026-12-05)
+
+
+### Bug Fixes
+
+* bump the default group across 1 directory with 15 updates ([#2353](https://github.com/wfcd/warframe-status/issues/2353)) ([875be39](https://github.com/wfcd/warframe-status/commit/875be39b7b68efd858fc4efd9a6fad6d69fde315))
+
 ## [3.4.2](https://github.com/wfcd/warframe-status/compare/v3.4.1...v3.4.2) (2026-11-27)
 
 
