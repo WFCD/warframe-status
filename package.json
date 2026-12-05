@@ -62,7 +62,7 @@
     "warframe-worldstate-parser": "^5.5.13",
     "winston": "^3.19.0",
     "worldstate-emitter": "^2.5.8",
-    "ws": "^8.23.0"
+    "ws": "^8.23.1"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.8",
