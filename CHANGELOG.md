@@ -1,3 +1,11 @@
+## [3.4.4](https://github.com/wfcd/warframe-status/compare/v3.4.3...v3.4.4) (2026-12-05)
+
+
+### Bug Fixes
+
+* **sec:** bump cross-spawn from 7.0.6 to 7.1.2 ([#2356](https://github.com/wfcd/warframe-status/issues/2356)) ([d3f83b2](https://github.com/wfcd/warframe-status/commit/d3f83b2a75fedfb5bce6cbabc342f63a563683e7))
+* **sec:** bump ws from 8.23.0 to 8.23.1 ([#2358](https://github.com/wfcd/warframe-status/issues/2358)) ([37e16c7](https://github.com/wfcd/warframe-status/commit/37e16c7537422e7dd40305c31bd04646e3b1323b))
+
 ## [3.4.3](https://github.com/wfcd/warframe-status/compare/v3.4.2...v3.4.3) (2026-12-05)
 
 
