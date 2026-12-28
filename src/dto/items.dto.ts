@@ -88,8 +88,8 @@ export class GenerateModConfigDto {
   @Transform(({ value }) =>
     typeof value === 'string' ? value.toLowerCase() : value,
   )
-  @IsIn(['png', 'jpeg', 'webp', 'avif'])
-  format?: 'png' | 'jpeg' | 'webp' | 'avif';
+  @IsIn(['png', 'jpg', 'jpeg', 'webp'])
+  format?: 'png' | 'jpg' | 'jpeg' | 'webp';
 
   @ApiProperty({
     description: 'Create a collapsed or "equipped" version of the mod',

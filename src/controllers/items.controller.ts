@@ -23,7 +23,10 @@ import {
 } from '@nestjs/swagger';
 import type { ItemsCacheService } from '@services/items-cache.service';
 import type { Mod } from '@wfcd/items';
-import generate, { generateCollapsed } from '@wfcd/mod-generator';
+import generate, {
+  type GenerateModProps,
+  generateCollapsed,
+} from '@wfcd/mod-generator';
 import type { Request, Response } from 'express';
 
 interface QueryParams {
@@ -476,7 +479,7 @@ export class ItemsController {
     required: false,
     default: 'png',
     description:
-      'Image format output. Supports PNG, JPEG, AVIF, and WEBP. Defaults to PNG',
+      'Image format output. Supports PNG, JPEG, and WEBP. Defaults to PNG',
     example: 'format=png',
     type: String,
   })
@@ -523,11 +526,11 @@ export class ItemsController {
       (result as Mod).uniqueName?.toLowerCase() === uniqueName.toLowerCase()
     ) {
       const mod = result as Mod;
-      const options = {
+      const options: GenerateModProps = {
         mod,
         rank,
         setBonus,
-        output: { format },
+        output: format,
       };
 
       const image = mini
