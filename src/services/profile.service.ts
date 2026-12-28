@@ -1,6 +1,6 @@
 import { USER_AGENT } from '@nest/config/integrations';
 import { Inject, Injectable } from '@nestjs/common';
-import ArsenalParser from '@wfcd/arsenal-parser';
+import ArsenalParser, { type BaseArsenalData } from '@wfcd/arsenal-parser';
 import Profile, { type RawProfile } from '@wfcd/profile-parser/Profile';
 import Stats, { type RawStats } from '@wfcd/profile-parser/Stats';
 import XpInfo, { type RawXpItem } from '@wfcd/profile-parser/XpInfo';
@@ -10,11 +10,6 @@ import type { TwitchCacheService } from './twitch-cache.service';
 interface ProfileData {
   Results: RawProfile[];
   Stats: RawStats;
-}
-
-interface ArsenalData {
-  accountInfo: unknown;
-  [key: string]: unknown;
 }
 
 /**
@@ -139,16 +134,13 @@ export class ProfileService {
         },
       });
 
-      const data: ArsenalData = await response.json();
+      const data: BaseArsenalData = await response.json();
 
       if (!data.accountInfo) {
         return undefined;
       }
 
-      const parser = new ArsenalParser();
-      return parser.parseClipboard(
-        JSON.stringify(data),
-      ) as unknown as ArsenalParser;
+      return new ArsenalParser(data);
     } catch (_error) {
       return undefined;
     }
