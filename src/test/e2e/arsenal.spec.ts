@@ -27,7 +27,7 @@ describe('Arsenal endpoint with the real parser', () => {
     await app?.close();
   });
 
-  async function getArsenal(payload: object) {
+  const getArsenal = async (payload: object) => {
     const originalFetch = globalThis.fetch;
     try {
       globalThis.fetch = async (input, init) => {
@@ -51,7 +51,7 @@ describe('Arsenal endpoint with the real parser', () => {
     } finally {
       globalThis.fetch = originalFetch;
     }
-  }
+  };
 
   it('parses account, warframe and installed mod from a DE response', async () => {
     const res = await getArsenal({
