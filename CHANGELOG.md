@@ -1,3 +1,11 @@
+## [3.4.7](https://github.com/wfcd/warframe-status/compare/v3.4.6...v3.4.7) (2026-12-29)
+
+
+### Bug Fixes
+
+* bump the default group across 1 directory with 13 updates ([#2378](https://github.com/wfcd/warframe-status/issues/2378)) ([aec3f02](https://github.com/wfcd/warframe-status/commit/aec3f026f1f9d94252f8280e86650046d306c0d5))
+* **profile:** pass active loadout to ArsenalParser ([#2379](https://github.com/wfcd/warframe-status/issues/2379)) ([fb6f2e9](https://github.com/wfcd/warframe-status/commit/fb6f2e9ff1629a86d1fec98087da09d1e1da01d1))
+
 ## [3.4.6](https://github.com/wfcd/warframe-status/compare/v3.4.5...v3.4.6) (2026-12-12)
 
 
