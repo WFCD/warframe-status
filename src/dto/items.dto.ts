@@ -1,4 +1,5 @@
 import { ApiProperty } from '@nestjs/swagger';
+import { EXPORT_FORMATS, type Format } from '@wfcd/mod-generator';
 import { Transform, Type } from 'class-transformer';
 import {
   IsBoolean,
@@ -88,8 +89,8 @@ export class GenerateModConfigDto {
   @Transform(({ value }) =>
     typeof value === 'string' ? value.toLowerCase() : value,
   )
-  @IsIn(['png', 'jpeg', 'webp', 'avif'])
-  format?: 'png' | 'jpeg' | 'webp' | 'avif';
+  @IsIn(EXPORT_FORMATS)
+  format?: Format;
 
   @ApiProperty({
     description: 'Create a collapsed or "equipped" version of the mod',
